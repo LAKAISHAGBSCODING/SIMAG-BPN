@@ -1,0 +1,37 @@
+<?php
+
+return [
+    'required' => ':Attribute wajib diisi.',
+    'string' => ':Attribute harus berupa teks.',
+    'email' => 'Format email belum benar.',
+    'unique' => ':Attribute ini sudah terdaftar. Coba masuk saja.',
+    'confirmed' => 'Konfirmasi kata sandi belum sama.',
+    'regex' => 'Format :attribute belum benar.',
+    'in' => 'Pilihan :attribute tidak tersedia.',
+    'date_format' => 'Format :attribute belum benar.',
+    'after' => ':Attribute harus setelah :date.',
+    'after_or_equal' => ':Attribute tidak boleh sebelum hari ini.',
+    'file' => ':Attribute harus berupa file.',
+    'uploaded' => ':Attribute gagal diunggah. Coba file yang lebih kecil.',
+    'mimes' => ':Attribute harus berupa PDF, JPG, atau PNG.',
+    'min' => ['string' => ':Attribute minimal :min karakter.'],
+    'max' => [
+        'string' => ':Attribute maksimal :max karakter.',
+        'file' => 'Ukuran :attribute terlalu besar, maksimal 1 MB.',
+    ],
+    'attributes' => [
+        'name' => 'nama lengkap',
+        'institution' => 'asal kampus / sekolah',
+        'email' => 'email',
+        'password' => 'kata sandi',
+        'major' => 'jurusan / program studi',
+        'student_number' => 'NIM / NISN',
+        'phone' => 'nomor HP',
+        'type' => 'jenis magang',
+        'start_date' => 'tanggal mulai',
+        'end_date' => 'tanggal selesai',
+        'surat' => 'surat pengantar',
+        'cv' => 'CV',
+        'kartu' => 'KTM / kartu pelajar',
+    ],
+];
